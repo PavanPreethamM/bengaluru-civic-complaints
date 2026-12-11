@@ -10,7 +10,7 @@ commissioner would ask:
 
 **Stack:** SQL (DuckDB) · Python (Pandas) · Streamlit + Plotly dashboard · Power BI star schema + DAX
 
-> Live dashboard: _add your Streamlit Cloud link here_
+> **Live dashboard:** https://bengaluru-civic-complaints.streamlit.app
 
 ## Key findings
 

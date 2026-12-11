@@ -70,7 +70,8 @@ SELECT count(*) n,
        count(rating) rated
 FROM g WHERE {W}""", params).iloc[0]
 
-c1, c2, c3, c4, c5 = st.columns(5)
+# a horizontal container wraps the cards on narrow screens instead of truncating the numbers
+c1 = c2 = c3 = c4 = c5 = st.container(horizontal=True)
 c1.metric("Complaints", f"{k.n/1e6:.2f}M" if k.n >= 1e6 else f"{int(k.n):,}")
 c2.metric("Still open", f"{(k.open_n or 0)/1e3:.1f}k")
 c3.metric("Open 90+ days", f"{(k.old_n or 0)/1e3:.1f}k")
